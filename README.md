@@ -1,7 +1,7 @@
 
 <h1 align="center">Hey Everyone 👋, I'm Dipanshi Jain</h1>
 
-<h3 align="center">A passionate Computer Science Student from India 🇮🇳</h3>
+<h3 align="center">A passionate Computer Science Student from India</h3>
 
 ## 🌐 Socials
 
