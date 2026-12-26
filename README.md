@@ -3,15 +3,6 @@
 
 <h3 align="center">A passionate Computer Science Student from India 🇮🇳</h3>
 
-## 💫 About Me
-
-- 🎓 Pursuing B.Tech in Computer Science at GLA University
-- 💻 Interested in Full Stack Development
-- 🤖 Exploring AI and Machine Learning
-- 🌱 Currently improving my DSA and development skills
-- 🚀 Building projects and contributing to Open Source
-- 💬 Ask me about Java, React and Web Development
-
 ## 🌐 Socials
 
 <p>
@@ -28,7 +19,7 @@
 <p>
 <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode"/>
 </p>
-
+<!-- 
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -38,8 +29,6 @@
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dipanshi123&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
+</p> -->
 
 <p align="center">✨ Learning, Building & Growing 🚀</p>
